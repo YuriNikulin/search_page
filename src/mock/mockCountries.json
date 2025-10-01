@@ -1,0 +1,308 @@
+[
+  {
+    "name": "Afghanistan",
+    "capital": "Kabul",
+    "population": 41100000,
+    "languages": ["Pashto", "Dari"]
+  },
+  {
+    "name": "Albania",
+    "capital": "Tirana",
+    "population": 2830000,
+    "languages": ["Albanian"]
+  },
+  {
+    "name": "Algeria",
+    "capital": "Algiers",
+    "population": 45200000,
+    "languages": ["Arabic", "Tamazight"]
+  },
+  {
+    "name": "Argentina",
+    "capital": "Buenos Aires",
+    "population": 45900000,
+    "languages": ["Spanish"]
+  },
+  {
+    "name": "Australia",
+    "capital": "Canberra",
+    "population": 26700000,
+    "languages": ["English"]
+  },
+  {
+    "name": "Austria",
+    "capital": "Vienna",
+    "population": 9100000,
+    "languages": ["German"]
+  },
+  {
+    "name": "Bangladesh",
+    "capital": "Dhaka",
+    "population": 172000000,
+    "languages": ["Bengali"]
+  },
+  {
+    "name": "Belgium",
+    "capital": "Brussels",
+    "population": 11600000,
+    "languages": ["Dutch", "French", "German"]
+  },
+  {
+    "name": "Brazil",
+    "capital": "Brasília",
+    "population": 216000000,
+    "languages": ["Portuguese"]
+  },
+  {
+    "name": "Bulgaria",
+    "capital": "Sofia",
+    "population": 6700000,
+    "languages": ["Bulgarian"]
+  },
+  {
+    "name": "Canada",
+    "capital": "Ottawa",
+    "population": 39500000,
+    "languages": ["English", "French"]
+  },
+  {
+    "name": "Chile",
+    "capital": "Santiago",
+    "population": 19600000,
+    "languages": ["Spanish"]
+  },
+  {
+    "name": "China",
+    "capital": "Beijing",
+    "population": 1412000000,
+    "languages": ["Mandarin Chinese"]
+  },
+  {
+    "name": "Colombia",
+    "capital": "Bogotá",
+    "population": 52800000,
+    "languages": ["Spanish"]
+  },
+  {
+    "name": "Croatia",
+    "capital": "Zagreb",
+    "population": 3900000,
+    "languages": ["Croatian"]
+  },
+  {
+    "name": "Czech Republic",
+    "capital": "Prague",
+    "population": 10600000,
+    "languages": ["Czech"]
+  },
+  {
+    "name": "Denmark",
+    "capital": "Copenhagen",
+    "population": 5900000,
+    "languages": ["Danish"]
+  },
+  {
+    "name": "Dominican Republic",
+    "capital": "Santo Domingo",
+    "population": 11400000,
+    "languages": ["Spanish"]
+  },
+  {
+    "name": "Ecuador",
+    "capital": "Quito",
+    "population": 18600000,
+    "languages": ["Spanish"]
+  },
+  {
+    "name": "Egypt",
+    "capital": "Cairo",
+    "population": 112000000,
+    "languages": ["Arabic"]
+  },
+  {
+    "name": "Estonia",
+    "capital": "Tallinn",
+    "population": 1330000,
+    "languages": ["Estonian"]
+  },
+  {
+    "name": "Ethiopia",
+    "capital": "Addis Ababa",
+    "population": 126000000,
+    "languages": ["Amharic"]
+  },
+  {
+    "name": "Finland",
+    "capital": "Helsinki",
+    "population": 5600000,
+    "languages": ["Finnish", "Swedish"]
+  },
+  {
+    "name": "France",
+    "capital": "Paris",
+    "population": 65300000,
+    "languages": ["French"]
+  },
+  {
+    "name": "Germany",
+    "capital": "Berlin",
+    "population": 83200000,
+    "languages": ["German"]
+  },
+  {
+    "name": "Greece",
+    "capital": "Athens",
+    "population": 10300000,
+    "languages": ["Greek"]
+  },
+  {
+    "name": "Hungary",
+    "capital": "Budapest",
+    "population": 9700000,
+    "languages": ["Hungarian"]
+  },
+  {
+    "name": "India",
+    "capital": "New Delhi",
+    "population": 1426000000,
+    "languages": ["Hindi", "English"]
+  },
+  {
+    "name": "Indonesia",
+    "capital": "Jakarta",
+    "population": 278000000,
+    "languages": ["Indonesian"]
+  },
+  {
+    "name": "Iran",
+    "capital": "Tehran",
+    "population": 89200000,
+    "languages": ["Persian (Farsi)"]
+  },
+  {
+    "name": "Iraq",
+    "capital": "Baghdad",
+    "population": 45600000,
+    "languages": ["Arabic", "Kurdish"]
+  },
+  {
+    "name": "Ireland",
+    "capital": "Dublin",
+    "population": 5200000,
+    "languages": ["Irish", "English"]
+  },
+  {
+    "name": "Israel",
+    "capital": "Jerusalem",
+    "population": 9700000,
+    "languages": ["Hebrew", "Arabic"]
+  },
+  {
+    "name": "Italy",
+    "capital": "Rome",
+    "population": 59000000,
+    "languages": ["Italian"]
+  },
+  {
+    "name": "Japan",
+    "capital": "Tokyo",
+    "population": 123000000,
+    "languages": ["Japanese"]
+  },
+  {
+    "name": "Jordan",
+    "capital": "Amman",
+    "population": 11300000,
+    "languages": ["Arabic"]
+  },
+  {
+    "name": "Kenya",
+    "capital": "Nairobi",
+    "population": 55900000,
+    "languages": ["Swahili", "English"]
+  },
+  {
+    "name": "Latvia",
+    "capital": "Riga",
+    "population": 1860000,
+    "languages": ["Latvian"]
+  },
+  {
+    "name": "Lithuania",
+    "capital": "Vilnius",
+    "population": 2790000,
+    "languages": ["Lithuanian"]
+  },
+  {
+    "name": "Malaysia",
+    "capital": "Kuala Lumpur",
+    "population": 34300000,
+    "languages": ["Malay"]
+  },
+  {
+    "name": "Mexico",
+    "capital": "Mexico City",
+    "population": 128000000,
+    "languages": ["Spanish"]
+  },
+  {
+    "name": "Morocco",
+    "capital": "Rabat",
+    "population": 37600000,
+    "languages": ["Arabic", "Tamazight"]
+  },
+  {
+    "name": "Netherlands",
+    "capital": "Amsterdam",
+    "population": 17800000,
+    "languages": ["Dutch"]
+  },
+  {
+    "name": "Nigeria",
+    "capital": "Abuja",
+    "population": 227000000,
+    "languages": ["English"]
+  },
+  {
+    "name": "Norway",
+    "capital": "Oslo",
+    "population": 5500000,
+    "languages": ["Norwegian"]
+  },
+  {
+    "name": "Pakistan",
+    "capital": "Islamabad",
+    "population": 242000000,
+    "languages": ["Urdu", "English"]
+  },
+  {
+    "name": "Peru",
+    "capital": "Lima",
+    "population": 34200000,
+    "languages": ["Spanish"]
+  },
+  {
+    "name": "Philippines",
+    "capital": "Manila",
+    "population": 118000000,
+    "languages": ["Filipino", "English"]
+  },
+  {
+    "name": "Poland",
+    "capital": "Warsaw",
+    "population": 37400000,
+    "languages": ["Polish"]
+  },
+  {
+    "name": "Portugal",
+    "capital": "Lisbon",
+    "population": 10300000,
+    "languages": ["Portuguese"]
+  },
+  {
+    "name": "Romania",
+    "capital": "Bucharest",
+    "population": 19000000,
+    "languages": ["Romanian"]
+  }
+]
